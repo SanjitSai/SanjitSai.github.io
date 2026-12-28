@@ -685,6 +685,19 @@
       flex: 1;
     }
 
+    .project-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .project-stats strong {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
     .project-tags {
       display: flex;
       flex-wrap: wrap;
@@ -1130,8 +1143,73 @@
   <section id="projects">
     <div class="container fade-in">
       <div class="section-label">Projects</div>
-      <h2 class="section-title">Personal builds</h2>
+      <h2 class="section-title">Competitions &amp; personal builds</h2>
       <div class="projects-grid">
+
+        <a class="project-card" href="https://github.com/SanjitSai/Pokemon-TCG-AI-Battle-Agent" target="_blank" rel="noopener">
+          <div class="project-card-top">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="4" width="11" height="16" rx="2" />
+                <path d="M17.5 6.5l2.2.6a2 2 0 0 1 1.4 2.4l-2.4 9a2 2 0 0 1-1.7 1.5" />
+              </svg>
+            </div>
+            <span class="project-ext-link">
+              <svg viewBox="0 0 24 24">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </span>
+          </div>
+          <div class="project-name">Pokémon TCG AI Battle Agent</div>
+          <div class="project-stats">
+            <span><strong>Top 5%</strong> on Kaggle</span>
+            <span>Best rank 95 / 2,238</span>
+            <span>Peak score 1052</span>
+          </div>
+          <div class="project-desc">Reinforcement-learning agent for The Pokémon Company&rsquo;s Kaggle challenge. A transformer policy trained with PPO self-play makes decisions under hidden information, and new versions must beat the old one in best-of-three matches.</div>
+          <div class="project-tags">
+            <span class="project-tag">PyTorch</span>
+            <span class="project-tag">Reinforcement Learning</span>
+            <span class="project-tag">PPO</span>
+            <span class="project-tag">Self-Play</span>
+            <span class="project-tag">Transformers</span>
+          </div>
+          <div class="project-lang"><span class="lang-dot" style="background:#DA5B0B"></span>Jupyter Notebook</div>
+        </a>
+
+        <a class="project-card" href="https://github.com/SanjitSai/Breast-Cancer-Progression-Prediction" target="_blank" rel="noopener">
+          <div class="project-card-top">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M3 3v18h18" />
+                <path d="M7 7h4v4h4v4h5" />
+              </svg>
+            </div>
+            <span class="project-ext-link">
+              <svg viewBox="0 0 24 24">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </span>
+          </div>
+          <div class="project-name">Breast Cancer Progression Prediction</div>
+          <div class="project-stats">
+            <span><strong>0.71</strong> C-index on Kaggle</span>
+            <span>Rank 1,025 / 4,587 (Dec 2026)</span>
+          </div>
+          <div class="project-desc">Survival-ranking ensemble for Novartis&rsquo; Kaggle competition. Uses the first 99 days of treatment to rank patients by progression risk, blending community and pretrained models with validation on shifted patient groups.</div>
+          <div class="project-tags">
+            <span class="project-tag">Survival Analysis</span>
+            <span class="project-tag">CatBoost</span>
+            <span class="project-tag">XGBoost</span>
+            <span class="project-tag">TabPFN</span>
+            <span class="project-tag">Ensembling</span>
+          </div>
+          <div class="project-lang"><span class="lang-dot" style="background:#DA5B0B"></span>Jupyter Notebook</div>
+        </a>
 
         <a class="project-card" href="https://github.com/SanjitSai/Prediction-Market-Divergence-Scanner" target="_blank"
           rel="noopener">
